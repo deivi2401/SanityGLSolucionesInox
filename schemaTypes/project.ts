@@ -27,10 +27,9 @@ export const project = defineType({
       type: 'string',
       options: {
         list: [
-          {title: 'Industrial', value: 'Industrial'},
-          {title: 'Arquitectónico', value: 'Arquitectónico'},
-          {title: 'Marino', value: 'Marino'},
-          {title: 'Aeroespacial', value: 'Aeroespacial'},
+          {title: 'Residenciales', value: 'Residenciales'},
+          {title: 'Restauranteras', value: 'Restauranteras'},
+          {title: 'Industriales', value: 'Industriales'},
         ],
       },
       validation: (rule) => rule.required(),
